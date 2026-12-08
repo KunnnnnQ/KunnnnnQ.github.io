@@ -4,7 +4,138 @@
   }
 </style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://kunnnnnq.github.io/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
     initTheme();
-  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item active"> <a class="nav-link" href="/">about <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/blog/">blog </a> </li> <li class="nav-item "> <a class="nav-link" href="/projects/">projects </a> </li> <li class="nav-item "> <a class="nav-link" href="/repositories/">repositories </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title"> <span class="font-weight-bold">Kunqi</span> Zhang </h1> <p class="desc">Student at <a href="https://www.hku.hk/" rel="external nofollow noopener" target="_blank">The University of Hong Kong</a>.</p> </header> <article> <div class="profile float-right"> </div> <div class="clearfix"> <p>I build and evaluate systems where correctness under adversarial or faulty conditions matters: prompt injection against AI agents, address poisoning and MEV on Ethereum, and reliable job processing in distributed systems.</p> <p>This site collects my <a href="/projects/">projects</a> and <a href="/blog/">notes</a> on recent papers and experiments.</p> </div> <div class="social"> <div class="contact-icons"> <a href="https://github.com/KunnnnnQ" title="Github username" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-github"></i></a> <a href="/feed.xml" title="Rss icon"><i class="fa-solid fa-square-rss"></i></a> </div> <div class="contact-note">The best way to reach me is through GitHub. </div> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Kunqi Zhang. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item active"> <a class="nav-link" href="/">about <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/blog/">blog </a> </li> <li class="nav-item "> <a class="nav-link" href="/projects/">projects </a> </li> <li class="nav-item "> <a class="nav-link" href="/repositories/">repositories </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title"> <span class="font-weight-bold">Kunqi</span> Zhang </h1> <p class="desc">MSc in Computer Science at <a href="https://www.hku.hk/" rel="external nofollow noopener" target="_blank">The University of Hong Kong</a> · AI Systems, Agent Security &amp; Applied Engineering</p> </header> <article> <div class="profile float-right"> </div> <div class="clearfix"> <style>
+.kz-wrap {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.kz-hero-card {
+  max-width: 680px;
+  padding: 1.5rem 1.65rem;
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(126, 58, 108, 0.12), rgba(79, 70, 229, 0.08));
+  border: 1px solid rgba(139, 92, 246, 0.24);
+  line-height: 1.72;
+  font-size: 1.01rem;
+}
+html[data-theme="dark"] .kz-hero-card {
+  background: linear-gradient(145deg, rgba(96, 46, 79, 0.72), rgba(62, 34, 68, 0.58));
+  border: 1px solid rgba(216, 150, 196, 0.24);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+.kz-hero-card strong {
+  font-weight: 700;
+}
+.kz-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+.kz-pill {
+  display: inline-block;
+  padding: 0.22rem 0.68rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  background: rgba(99, 102, 241, 0.1);
+  border: 1px solid rgba(99, 102, 241, 0.25);
+}
+html[data-theme="dark"] .kz-pill {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+.kz-section-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0 0 0.75rem 0;
+  letter-spacing: -0.01em;
+}
+.kz-about-text {
+  line-height: 1.72;
+  margin-bottom: 0.65rem;
+}
+.kz-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 0.9rem;
+}
+.kz-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+.kz-card {
+  padding: 1.15rem 1.25rem;
+  border-radius: 12px;
+  background: rgba(128, 128, 128, 0.05);
+  border: 1px solid rgba(128, 128, 128, 0.18);
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+html[data-theme="dark"] .kz-card {
+  background: rgba(255, 255, 255, 0.035);
+  border-color: rgba(255, 255, 255, 0.11);
+}
+.kz-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(139, 92, 246, 0.5);
+}
+.kz-card-title {
+  font-size: 1.02rem;
+  font-weight: 650;
+  margin-bottom: 0.38rem;
+}
+.kz-card-title a {
+  text-decoration: none;
+}
+.kz-card-title a:hover {
+  text-decoration: underline;
+}
+.kz-card-desc {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  opacity: 0.9;
+  margin: 0;
+}
+.kz-meta {
+  margin-top: 0.65rem;
+  font-size: 0.78rem;
+  opacity: 0.75;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.kz-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+.kz-links-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.35rem;
+}
+.kz-btn {
+  display: inline-block;
+  padding: 0.42rem 0.95rem;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 550;
+  text-decoration: none !important;
+  border: 1px solid rgba(128, 128, 128, 0.28);
+  background: rgba(128, 128, 128, 0.06);
+}
+html[data-theme="dark"] .kz-btn {
+  border-color: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+}
+.kz-btn:hover {
+  border-color: rgba(139, 92, 246, 0.65);
+}
+</style> <div class="kz-wrap"> <div class="kz-hero-card"> <div> ⚡ <strong>Hello! I'm Kunqi Zhang, an MSc Computer Science student at The University of Hong Kong</strong> (AI &amp; Decentralized Technologies; CDS Entrance Scholarship &amp; Student Representative). I build and evaluate applied AI systems, agent security harnesses, and verifiable full-stack applications where correctness under adversarial or faulty real-world conditions matters. </div> <div class="kz-pills"> <span class="kz-pill">AI Applications &amp; FDE</span> <span class="kz-pill">Agent Security &amp; Evals</span> <span class="kz-pill">Full-Stack &amp; Distributed Systems</span> <span class="kz-pill">Verifiable FinTech / Web3</span> </div> </div> <div> <h2 class="kz-section-title">🌈 About Me</h2> <p class="kz-about-text"> Before joining HKU, I earned my BSc in Computer Science (Cybersecurity track) from the <strong>University of Glasgow</strong> and spent an exchange year studying Artificial Intelligence and Informatics at <strong>Kyoto University</strong>. Previously, I worked as a Full-Stack Development Intern at Shanghai Huaxun Network Systems, delivering React/TypeScript modules, API integrations, and performance optimizations for enterprise operations platforms. </p> <p class="kz-about-text"> Across my projects, I care most about <strong>reproducible evaluation</strong>, <strong>traceable evidence</strong>, and <strong>explicit fail-closed degradation</strong>—whether inspecting what browser agents actually parse on untrusted web pages, surfacing calibrated risk signals for financial compliance, or testing reliability promises in asynchronous job queues. </p> <div class="kz-links-bar"> <a class="kz-btn" href="/projects/">Explore Projects →</a> <a class="kz-btn" href="/blog/">Technical Notes →</a> <a class="kz-btn" href="https://github.com/KunnnnnQ" target="_blank" rel="noopener">GitHub (@KunnnnnQ)</a> <a class="kz-btn" href="https://www.linkedin.com/in/kunqizhang-cs/" target="_blank" rel="noopener">LinkedIn</a> </div> </div> <div> <h2 class="kz-section-title">🧭 Focus Areas</h2> <div class="kz-grid-3"> <div class="kz-card"> <div class="kz-card-title">🛡️ Agent Security &amp; Evals</div> <p class="kz-card-desc">Cross-channel indirect prompt injection detection, capability-aware risk scoring, and automated regression harnesses.</p> </div> <div class="kz-card"> <div class="kz-card-title">⚙️ Applied AI Workflows</div> <p class="kz-card-desc">Multi-stage LLM pipelines decoupled by strict JSON contracts, FastAPI + React interfaces, and calibrated guardrails.</p> </div> <div class="kz-card"> <div class="kz-card-title">🔗 Reliable &amp; Verifiable Systems</div> <p class="kz-card-desc">Fault-injection testing for distributed task queues, EIP-7702 on-chain settlement protection, and AMM MEV modeling.</p> </div> </div> </div> <div> <h2 class="kz-section-title">🛠️ Selected Work</h2> <div class="kz-grid-2"> <div class="kz-card"> <div class="kz-card-title"><a href="https://github.com/KunnnnnQ/InjectionLens" target="_blank" rel="noopener">InjectionLens ↗</a></div> <p class="kz-card-desc">Multi-channel indirect prompt injection analyzer comparing raw HTML, rendered DOM, Reader view, and accessibility trees against agent tool permissions (254 automated tests).</p> <div class="kz-meta">Node.js · Playwright · Agent Security · Evaluation Harness</div> </div> <div class="kz-card"> <div class="kz-card-title"><a href="https://github.com/KunnnnnQ/icbc-echain-guard" target="_blank" rel="noopener">ICBC e-Chain Guard ↗</a></div> <p class="kz-card-desc">Explainable on-chain virtual-asset risk evidence system using temporal-split GCN &amp; XGBoost with Platt calibration and fail-closed FastAPI degradation.</p> <div class="kz-meta">Python · PyTorch · FastAPI · FinTech Risk Review</div> </div> <div class="kz-card"> <div class="kz-card-title"><a href="https://github.com/KunnnnnQ/TrueSend" target="_blank" rel="noopener">TrueSend ↗</a></div> <p class="kz-card-desc">Ethereum address-poisoning defense verifying true transaction signers, generating readable address fingerprints, and holding unfamiliar payouts via EIP-7702.</p> <div class="kz-meta">TypeScript · Solidity · EIP-7702 · Wallet Security</div> </div> <div class="kz-card"> <div class="kz-card-title"><a href="https://github.com/KunnnnnQ/cybersecurity-knowledge-map" target="_blank" rel="noopener">Cybersecurity Knowledge Map ↗</a></div> <p class="kz-card-desc">Six-stage LLM agent pipeline decoupled via JSON schemas for PDF concept extraction, prerequisite graph synthesis, and grounded study-path Q&amp;A.</p> <div class="kz-meta">Python · FastAPI · Multi-Agent Pipeline · NetworkX</div> </div> <div class="kz-card"> <div class="kz-card-title"><a href="https://github.com/KunnnnnQ/amm-mev-analysis" target="_blank" rel="noopener">AMM MEV Analysis ↗</a></div> <p class="kz-card-desc">Protocol-agnostic constrained-optimization framework modeling sandwich attacks and critical slippage thresholds across Uniswap V2, V3, and Balancer.</p> <div class="kz-meta">Python · Mechanism Modeling · Honours Dissertation</div> </div> <div class="kz-card"> <div class="kz-card-title"><a href="https://github.com/KunnnnnQ/web3-construction-research" target="_blank" rel="noopener">Web3 Verifiable Collaboration ↗</a></div> <p class="kz-card-desc">Auditable state-transition prototype linking credential gating, SHA-256 document commitments, multi-sig verification, and conditional escrow settlement.</p> <div class="kz-meta">Hardhat · Smart Contracts · Verifiable Workflows</div> </div> </div> </div> <div> <h2 class="kz-section-title">🎓 Background</h2> <div class="kz-timeline"> <div> <strong>The University of Hong Kong (HKU)</strong> — MSc in Computer Science (AI &amp; Decentralized Technologies · CDS Entrance Scholarship)</div> <div> <strong>University of Glasgow</strong> — BSc in Computer Science (Cybersecurity Track, 2022–2026)</div> <div> <strong>Kyoto University</strong> — Undergraduate Exchange in Informatics &amp; AI (2024–2025)</div> <div> <strong>Shanghai Huaxun Network Systems</strong> — Full-Stack Software Engineering Intern (React, TypeScript, REST APIs, CI)</div> </div> </div> </div> </div> <div class="social"> <div class="contact-icons"> <a href="https://github.com/KunnnnnQ" title="Github username" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-github"></i></a> <a href="https://www.linkedin.com/in/kunqizhang-cs" title="Linkedin username" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-linkedin"></i></a> <a href="/feed.xml" title="Rss icon"><i class="fa-solid fa-square-rss"></i></a> </div> <div class="contact-note">The best way to reach me is through GitHub. </div> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Kunqi Zhang. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
@@ -63,12 +194,29 @@ ninja.data = [{
           description: "A research and competition prototype for explainable on-chain evidence in virtual-asset risk review.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_icbc_echain_guard/";
+            },},{id: "projects-cybersecurity-knowledge-map",
+          title: 'Cybersecurity Knowledge Map',
+          description: "Six-stage LLM pipeline decoupled via strict JSON contracts for course PDF extraction, prerequisite dependency graphing, and grounded study-path Q&amp;A.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/5_cybersecurity_knowledge_map/";
+            },},{id: "projects-web3-construction-research",
+          title: 'Web3 Construction Research',
+          description: "Verifiable collaboration prototype linking credential gating, SHA-256 document commitments, multi-sig review, and conditional escrow settlement on Hardhat.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_web3_construction_research/";
             },},{
         id: 'social-github',
         title: 'GitHub',
         section: 'Socials',
         handler: () => {
           window.open("https://github.com/KunnnnnQ", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/kunqizhang-cs", "_blank");
         },
       },{
         id: 'social-rss',
