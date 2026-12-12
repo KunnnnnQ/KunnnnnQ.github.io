@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Things I have built. Each card links to the source code.
+description: Selected software and research projects.
 nav: true
 nav_order: 3
 horizontal: false

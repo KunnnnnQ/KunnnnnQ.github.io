@@ -187,7 +187,7 @@ html[data-theme="dark"] .kz-btn {
     <div class="kz-grid-3">
       <div class="kz-card">
         <div class="kz-card-title">🛡️ Agent Security &amp; Evals</div>
-        <p class="kz-card-desc">Cross-channel indirect prompt injection detection, capability-aware risk scoring, and automated regression harnesses.</p>
+        <p class="kz-card-desc">Runtime defenses for persistent agent memory, cross-channel prompt injection detection, and automated security evaluation.</p>
       </div>
       <div class="kz-card">
         <div class="kz-card-title">⚙️ Applied AI Workflows</div>
@@ -203,6 +203,11 @@ html[data-theme="dark"] .kz-btn {
   <div>
     <h2 class="kz-section-title">🛠️ Selected Work</h2>
     <div class="kz-grid-2">
+      <div class="kz-card">
+        <div class="kz-card-title"><a href="{{ '/projects/memory-guard/' | relative_url }}">Memory Guard</a></div>
+        <p class="kz-card-desc">In an HKU team research project, I helped build runtime defenses for coding agents that use persistent memory. We compared provenance labeling, independent review, and pre-execution network gating, measuring both security outcomes and disruption to legitimate tasks.</p>
+        <div class="kz-meta">Python · Claude Code Hooks · Controlled Evaluation</div>
+      </div>
       <div class="kz-card">
         <div class="kz-card-title"><a href="https://github.com/KunnnnnQ/InjectionLens" target="_blank" rel="noopener">InjectionLens ↗</a></div>
         <p class="kz-card-desc">Multi-channel indirect prompt injection analyzer comparing raw HTML, rendered DOM, Reader view, and accessibility trees against agent tool permissions (254 automated tests).</p>
